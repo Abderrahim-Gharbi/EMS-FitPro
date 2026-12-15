@@ -161,21 +161,6 @@ Designed for deployment on Linux servers using Docker and Nginx.
 - Environment-based configuration.
 - Maintainable deployment architecture.
 
-## Screenshots
-
-### Landing Page
-
-### Member Portal
-
-### Intelligent Booking System
-
-### Administration Dashboard
-
-### Calendar & Schedule Management
-
-### Payment & Balance Management
-
----
 
 ## Project Objectives
 
@@ -186,10 +171,6 @@ Designed for deployment on Linux servers using Docker and Nginx.
 - Improve the member experience.
 - Provide administrators with efficient management tools.
 - Deliver a scalable and maintainable solution.
-
-## Project Status
-
-**Development in progress.**
 
 ## Author
 
